@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Навчальний вебсайт про розвиток ІТ-стартапів в Україні">
+  <meta name="author" content="Рудобаба Анатолій Юрійович">
+  <title>Підсумкова презентація | Розвиток ІТ-стартапів в Україні</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="container header-inner">
+    <a class="logo" href="index.html">IT<span>Start</span>UA</a>
+    <button class="menu-btn" id="menuBtn">Меню</button>
+    <nav id="mainNav">
+      <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="istoriia/index.html">Історія</a></li>
+        <li><a href="startapy/index.html">Стартапи</a></li>
+        <li><a href="pidtrymka/index.html">Підтримка</a></li>
+        <li><a href="pro-proekt/index.html">Про проєкт</a></li>
+        <li><a href="prezentatsiia.html" class="active">Презентація</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<div class="breadcrumbs"><div class="container"><a href="index.html">Головна</a><span class="sep">/</span><span>Підсумкова презентація</span></div></div>
+<main>
+<div class="container">
+<div class="content">
+<h1 class="page-title">Підсумкова презентація</h1>
+<p class="lead">Індивідуальне завдання №2 «Інтеграція знань з Прикладної інформатики». Тут зібрані всі практичні роботи, які я виконав з дисципліни «Прикладна інформатика» у MS Word, MS Excel і з HTML.</p>
+<p>Виконав: Рудобаба Анатолій Юрійович, група ЕО-102з. Викладач: Ляпіна Ірина Юріївна.</p>
+
+<div class="viewer">
+  <img id="slideImg" src="prezentatsiia/slide-01.jpg" alt="Слайд презентації">
+  <div class="viewer-bar">
+    <button id="prevSlide" class="btn">&larr; Назад</button>
+    <span id="slideNum">1 / 15</span>
+    <button id="nextSlide" class="btn">Далі &rarr;</button>
+  </div>
+</div>
+<p style="font-size:15px;color:#555">Слайди можна гортати кнопками або стрілками на клавіатурі.</p>
+
+<h2>Зміст презентації</h2>
+<ol>
+  <li>Титульний слайд</li>
+  <li>Перелік виконаних робіт</li>
+  <li>ЛР 1.1 ч.1 - розповідь «Моє життя» і форматування тексту (MS Word)</li>
+  <li>ЛР 1.1 ч.1 - зміст, план розповіді і титульний аркуш (MS Word)</li>
+  <li>ЛР 1.1 ч.2 - багаторівневий список і таблиця з формулами (MS Word)</li>
+  <li>ЛР 1.1 ч.2 - рівняння, схема алгоритму і WordArt (MS Word)</li>
+  <li>Лабораторний тренінг 2 - сайт на HTML і Google Сайт</li>
+  <li>Домашня робота №2 - основи роботи в MS Excel</li>
+  <li>ЛР 3.1 - математичні і логічні функції, графік</li>
+  <li>Пункт 1.2 - функції масивів і розв'язання рівнянь</li>
+  <li>Завдання 2.1 - структуровані таблиці і умовні підсумки</li>
+  <li>Завдання 2.2 - фільтри, функції баз даних і зведена таблиця</li>
+  <li>Завдання 2.1 п.10-15 - обмін даними між Word і Excel</li>
+  <li>Завдання 3 - фінансовий аналіз засобами MS Excel</li>
+  <li>Висновки</li>
+</ol>
+
+<h2>Скрінкасти</h2>
+<h3>Скрінкаст 1. Захист підсумкової презентації</h3>
+<video class="screencast" controls preload="metadata" src="video/prezentatsiia.mp4"></video>
+<h3>Скрінкаст 2. Внесення змін до сайту</h3>
+<p>Спочатку я знімаю своє обличчя, а потім, не зупиняючи запис, додаю на головну сторінку сайту новий блок «Цікаві факти»: пишу HTML-розмітку в index.html і стилі в css/style.css.</p>
+<video class="screencast" controls preload="metadata" src="video/zmina-saitu.mp4"></video>
+</div>
+</div>
+</div>
+</main>
+<script>
+(function () {
+  var n = 1, total = 15;
+  var img = document.getElementById("slideImg"), num = document.getElementById("slideNum");
+  function show() {
+    img.src = "prezentatsiia/slide-" + (n < 10 ? "0" + n : n) + ".jpg";
+    num.textContent = n + " / " + total;
+  }
+  document.getElementById("prevSlide").onclick = function () { if (n > 1) { n--; show(); } };
+  document.getElementById("nextSlide").onclick = function () { if (n < total) { n++; show(); } };
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "ArrowLeft" && n > 1) { n--; show(); }
+    if (e.key === "ArrowRight" && n < total) { n++; show(); }
+  });
+})();
+</script>
+<footer>
+  <div class="container footer-inner">
+    <div>
+      &copy; 2026 Рудобаба Анатолій Юрійович, група ЕО-102з, КНЕУ ім. Вадима Гетьмана<br>
+      Навчальний проєкт: Індивідуальне завдання №1 "Розробка вебсайту"
+    </div>
+    <div>
+      <a href="karta-saitu.html">Карта сайту</a> &nbsp;|&nbsp;
+      <a href="pro-proekt/avtor.html">Про автора</a> &nbsp;|&nbsp;
+      <a href="pro-proekt/dzherela.html">Джерела</a>
+    </div>
+  </div>
+</footer>
+<button id="toTop">Вгору</button>
+<script src="js/script.js"></script>
+</body>
+</html>
